@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Hug For You ❤️</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+overflow:hidden;
+background:linear-gradient(135deg,#ff6fa5,#ffb6c1,#ffe4ec,#fff8fb);
+}
+
+.card{
+width:90%;
+max-width:430px;
+background:rgba(255,255,255,.18);
+backdrop-filter:blur(15px);
+padding:35px;
+border-radius:25px;
+text-align:center;
+box-shadow:0 10px 35px rgba(0,0,0,.2);
+z-index:2;
+}
+
+h1{
+color:hotpink;
+font-size:32px;
+margin-bottom:15px;
+}
+
+p{
+color:blue;
+font-size:20px;
+line-height:32px;
+margin-bottom:25px;
+}
+
+button{
+padding:14px 30px;
+font-size:18px;
+border:none;
+border-radius:50px;
+cursor:pointer;
+background:white;
+color:#ff4f87;
+font-weight:bold;
+transition:.3s;
+margin:8px;
+}
+
+button:hover{
+transform:scale(1.08);
+}
+
+.heart{
+position:absolute;
+bottom:-40px;
+font-size:25px;
+animation:float 8s linear infinite;
+}
+
+@keyframes float{
+
+0%{
+transform:translateY(0) rotate(0deg);
+opacity:1;
+}
+
+100%{
+transform:translateY(-110vh) rotate(360deg);
+opacity:0;
+}
+
+}
+
+#hug{
+display:none;
+font-size:24px;
+margin-top:20px;
+animation:fade .8s;
+}
+
+@keyframes fade{
+from{opacity:0;}
+to{opacity:1;}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>🤍 Come Here 🤍</h1>
+
+<p>
+I know some days feel harder because we're far apart even tho i miss you more athu ellathayume hide pannitu ill make you feel better and smile always🥺🤍
+
+But if I could I'd hold your hand hug you tightly and remind you that you're never alone neega eppavume alone illa ma ethachu loosu mathri panni ill make you laugh untill your cheeks hurts Im always there for you🥺❤️
+</p>
+
+<button onclick="hugMe()">🤗 Hug Me Please </button>
+
+<button onclick="location.href='page4.html'">Next ❤️</button>
+
+<div id="hug">
+🤗🫂❤️💋<br><br>
+*Sending you the biggest virtual hug ever!*<br><br>
+I miss you... but I love you even more. ❤️
+</div>
+
+</div>
+
+<script>
+
+function hugMe(){
+document.getElementById("hug").style.display="block";
+}
+
+const emojis=["❤️","💖","💕","💘","💋","🌸","🤍"];
+
+setInterval(()=>{
+
+let h=document.createElement("div");
+
+h.className="heart";
+
+h.innerHTML=emojis[Math.floor(Math.random()*emojis.length)];
+
+h.style.left=Math.random()*100+"vw";
+
+h.style.fontSize=(20+Math.random()*20)+"px";
+
+h.style.animationDuration=(5+Math.random()*5)+"s";
+
+document.body.appendChild(h);
+
+setTimeout(()=>{
+h.remove();
+},9000);
+
+},250);
+
+</script>
+
+</body>
+</html>

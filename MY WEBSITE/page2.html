@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Little Story ❤️</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+overflow:hidden;
+background:linear-gradient(135deg,#ff7eb3,#ff758c,#ffd3e0,#fff0f6);
+}
+
+.card{
+width:90%;
+max-width:430px;
+background:rgba(255,255,255,.18);
+backdrop-filter:blur(15px);
+padding:35px;
+border-radius:25px;
+text-align:center;
+box-shadow:0 10px 35px rgba(0,0,0,.2);
+z-index:2;
+}
+
+h1{
+color:white;
+font-size:32px;
+margin-bottom:20px;
+}
+
+#text{
+color:royalblue;
+font-size:20px;
+line-height:34px;
+min-height:180px;
+}
+
+button{
+margin-top:25px;
+padding:14px 35px;
+border:none;
+border-radius:50px;
+background:white;
+color:#ff4f87;
+font-size:18px;
+font-weight:bold;
+cursor:pointer;
+display:none;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.08);
+}
+
+.heart{
+position:absolute;
+bottom:-40px;
+font-size:26px;
+animation:float 8s linear infinite;
+}
+
+@keyframes float{
+
+0%{
+transform:translateY(0);
+opacity:1;
+}
+
+100%{
+transform:translateY(-110vh);
+opacity:0;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>💌 For My Favorite Person</h1>
+
+<p id="text"></p>
+
+<button id="next" onclick="location.href='page3.html'">
+Next ❤️
+</button>
+
+</div>
+
+<script>
+
+const message=`Every sunrise reminds me that somewhere under the same sky I hope you smile now if not please smile ❤️ Even though we're miles apart you're still the first person I think about when I wake up and the last person I think about before I sleep you will always be my kanmani soon everthing will be fine enna nandathalum this distance can never change that ❤️`;
+
+let i=0;
+
+function type(){
+
+if(i<message.length){
+
+document.getElementById("text").innerHTML+=message.charAt(i);
+
+i++;
+
+setTimeout(type,40);
+
+}else{
+
+document.getElementById("next").style.display="inline-block";
+
+}
+
+}
+
+type();
+
+const emoji=["❤️","💕","💖","💗","💘","💋","🌸"];
+
+setInterval(()=>{
+
+let h=document.createElement("div");
+
+h.className="heart";
+
+h.innerHTML=emoji[Math.floor(Math.random()*emoji.length)];
+
+h.style.left=Math.random()*100+"vw";
+
+h.style.fontSize=(20+Math.random()*20)+"px";
+
+h.style.animationDuration=(5+Math.random()*4)+"s";
+
+document.body.appendChild(h);
+
+setTimeout(()=>{
+
+h.remove();
+
+},9000);
+
+},300);
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Why I Love You ❤️</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+overflow:hidden;
+background:linear-gradient(135deg,#ff4d88,#ff85a2,#ffc2d1,#fff0f5);
+}
+
+.card{
+width:90%;
+max-width:430px;
+padding:35px;
+text-align:center;
+background:rgba(255,255,255,.15);
+backdrop-filter:blur(15px);
+border-radius:30px;
+box-shadow:0 15px 40px rgba(0,0,0,.25);
+z-index:5;
+}
+
+h1{
+color:white;
+margin-bottom:15px;
+font-size:32px;
+}
+
+p{
+color:black;
+font-size:19px;
+line-height:32px;
+margin-bottom:20px;
+}
+
+.heart{
+font-size:70px;
+animation:beat 1s infinite;
+margin-bottom:20px;
+}
+
+@keyframes beat{
+0%{transform:scale(1);}
+50%{transform:scale(1.25);}
+100%{transform:scale(1);}
+}
+
+button{
+padding:15px 35px;
+border:none;
+border-radius:50px;
+background:white;
+color:#ff2d75;
+font-size:18px;
+font-weight:bold;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.08);
+}
+
+.float{
+position:absolute;
+bottom:-50px;
+font-size:24px;
+animation:up 8s linear infinite;
+}
+
+@keyframes up{
+0%{
+transform:translateY(0);
+opacity:1;
+}
+100%{
+transform:translateY(-110vh);
+opacity:0;
+}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<div class="heart">❤️</div>
+
+<h1>100 Reasons?</h1>
+
+<p>
+
+Do you think i need hundred reason to love I don't need 100 reasons to love you I JUST ONLY NEED ONE AND THATS ✨ YOU ✨ Your smile Your laugh Your kindness The way you care The way you scold the way you make me happy neraya iruku ma sollurathuku evlo sonnalum not enough ma onu matum sure ah solluren ma naa engayume pogamaten ma ungala avlo pudikum ma Everything about you makes my heart feel at home. ❤️
+
+</p>
+
+<button onclick="location.href='page5.html'">
+
+One More Thing ❤️
+
+</button>
+
+</div>
+
+<script>
+
+const emoji=["❤️","💕","💖","💗","💘","💞","💓","💋","🌸","✨"];
+
+setInterval(()=>{
+
+let h=document.createElement("div");
+
+h.className="float";
+
+h.innerHTML=emoji[Math.floor(Math.random()*emoji.length)];
+
+h.style.left=Math.random()*100+"vw";
+
+h.style.fontSize=(20+Math.random()*20)+"px";
+
+h.style.animationDuration=(5+Math.random()*5)+"s";
+
+document.body.appendChild(h);
+
+setTimeout(()=>{
+h.remove();
+},9000);
+
+},250);
+
+</script>
+
+</body>
+</html>

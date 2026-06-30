@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Forever Yours ❤️</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+overflow:hidden;
+background:linear-gradient(135deg,#ff5d8f,#ff99b8,#ffdbe7,#fff7fb);
+}
+
+.card{
+width:90%;
+max-width:450px;
+padding:35px;
+text-align:center;
+background:rgba(255,255,255,.18);
+backdrop-filter:blur(18px);
+border-radius:30px;
+box-shadow:0 15px 40px rgba(0,0,0,.2);
+z-index:2;
+}
+
+h1{
+color:royalblue;
+font-size:34px;
+margin-bottom:20px;
+}
+
+#letter{
+color:white;
+font-size:18px;
+line-height:32px;
+min-height:320px;
+white-space:pre-wrap;
+}
+
+.end{
+margin-top:20px;
+font-size:24px;
+color:white;
+font-weight:bold;
+display:none;
+animation:fade 2s;
+}
+
+@keyframes fade{
+from{opacity:0;}
+to{opacity:1;}
+}
+
+.heart{
+position:absolute;
+bottom:-50px;
+font-size:25px;
+animation:float 8s linear infinite;
+}
+
+@keyframes float{
+0%{
+transform:translateY(0);
+opacity:1;
+}
+100%{
+transform:translateY(-110vh);
+opacity:0;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<h1> My Kaadhal Kadhitham💌🤍</h1>
+
+<p id="letter"></p>
+
+<div class="end">
+
+❤️ Forever Yours ❤️
+
+<br><br>
+
+🫂💋🤍
+
+</div>
+
+</div>
+
+<script>
+
+const msg=`
+
+My Dearest Love,
+
+  If enda evlo polambs eh ketu you've reached this page...
+
+Rombave thank you for reading every little piece of my heart.
+
+I know distance isn't easy engaluku but
+
+I know there are days when you feel scared, lonely or unsure.
+
+But I hope this little website reminds you of one thing 
+
+You are deeply loved and cared more than you think
+
+Every morning I hope you smile.
+
+Every night I hope you're safe.
+
+I'm working towards the day we won't have to say "I miss you" through a screen anymore.
+
+One day
+
+I'll see your smile in front of me.
+
+I'll hold your hand.
+
+I'll hug you tighter than ever and solluven naa ippa engayume pogamten nu ma atha day rombave far laa illa ma everything going to be alright ma i pinky promise.
+
+Until then
+
+Please keep a little space for me in your heart
+
+Because you'll always have the biggest space in mine rombave pudikum ma ungala 
+
+I love you more than words can ever explain. ❤️`;
+
+let i=0;
+
+function type(){
+
+if(i<msg.length){
+
+document.getElementById("letter").innerHTML+=msg.charAt(i);
+
+i++;
+
+setTimeout(type,35);
+
+}else{
+
+document.querySelector(".end").style.display="block";
+
+}
+
+}
+
+type();
+
+const emoji=["❤️","💕","💖","💘","💋","🌸","✨","🤍"];
+
+setInterval(()=>{
+
+let h=document.createElement("div");
+
+h.className="heart";
+
+h.innerHTML=emoji[Math.floor(Math.random()*emoji.length)];
+
+h.style.left=Math.random()*100+"vw";
+
+h.style.fontSize=(20+Math.random()*20)+"px";
+
+h.style.animationDuration=(5+Math.random()*5)+"s";
+
+document.body.appendChild(h);
+
+setTimeout(()=>{
+h.remove();
+},9000);
+
+},250);
+
+</script>
+
+</body>
+</html>

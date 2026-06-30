@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Promise ❤️</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+overflow:hidden;
+background:linear-gradient(135deg,#ff4d88,#ff8fab,#ffd6e0,#fff5f8);
+}
+
+.card{
+width:90%;
+max-width:430px;
+padding:35px;
+text-align:center;
+background:rgba(255,255,255,.18);
+backdrop-filter:blur(18px);
+border-radius:30px;
+box-shadow:0 15px 40px rgba(0,0,0,.25);
+z-index:10;
+}
+
+h1{
+color:deepskyblue;
+font-size:34px;
+margin-bottom:20px;
+}
+
+p{
+color:white;
+font-size:20px;
+line-height:34px;
+margin-bottom:30px;
+}
+
+button{
+padding:15px 35px;
+font-size:18px;
+border:none;
+border-radius:50px;
+cursor:pointer;
+background:white;
+color:#ff2d75;
+font-weight:bold;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.08);
+}
+
+.heart{
+position:absolute;
+bottom:-50px;
+font-size:24px;
+animation:float 8s linear infinite;
+}
+
+@keyframes float{
+
+0%{
+transform:translateY(0);
+opacity:1;
+}
+
+100%{
+transform:translateY(-110vh);
+opacity:0;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>🤍 My Promise 🤍</h1>
+
+<p>
+
+I can't promise that every day will be easy for us But I can promise this I'll keep choosing you no matter what happen ill keep choosing you ❤️ I'll keep believing in us half way laa ungala vitutu pogamaten ma evlo kuduthutu your hope eh break pannamaten ma if you think that Ill stay here for you neega onnum someone i just love i truly care about you in everyways ❤️ I'll keep working towards our future One day this distance will become a memory and the first thing I'll do is give you the biggest hug ever. 🫂❤️
+
+</p>
+
+<button onclick="location.href='final.html'">
+Open My Heart 💌
+</button>
+
+</div>
+
+<script>
+
+const emoji=["❤️","💕","💖","💗","💘","💞","💓","💋","🌸","✨","🤍"];
+
+setInterval(()=>{
+
+let h=document.createElement("div");
+
+h.className="heart";
+
+h.innerHTML=emoji[Math.floor(Math.random()*emoji.length)];
+
+h.style.left=Math.random()*100+"vw";
+
+h.style.fontSize=(20+Math.random()*20)+"px";
+
+h.style.animationDuration=(5+Math.random()*5)+"s";
+
+document.body.appendChild(h);
+
+setTimeout(()=>{
+h.remove();
+},9000);
+
+},250);
+
+</script>
+
+</body>
+</html>
